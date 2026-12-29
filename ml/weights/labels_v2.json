@@ -1,0 +1,1 @@
+{"class_names":["fake","real"],"index_to_label":{"0":"fake","1":"real"},"label_to_index":{"fake":0,"real":1},"negative_class_name":"fake","positive_class_name":"real"}

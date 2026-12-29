@@ -1,0 +1,3 @@
+file_path,label,pair_id,source_id,split
+data/evaluation/original/pair001_original.mp4,real,pair001,source001,test
+data/evaluation/manipulated/pair001_manipulated.mp4,fake,pair001,source001,test

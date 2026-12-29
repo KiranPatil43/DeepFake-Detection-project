@@ -1,0 +1,55 @@
+/* Phase 14 Part 04 final fixes: dashboard layout (Report04 previously had no styles) */
+.columns{align-items:start}
+.media{position:sticky;top:16px;align-self:start}
+@media(max-width:780px){.media{position:static}}
+.report04{display:grid;gap:14px;font-variant-numeric:tabular-nums}
+.report04 h3{margin:10px 0 0;font-size:16px}
+.report04 p{margin:0}
+.report04 .verdict-box{--signal:#ffda90;display:grid;gap:10px;padding:clamp(14px,2vw,22px);border:1px solid var(--line);border-inline-start:4px solid var(--signal);border-radius:14px;background:#0b1420dd;overflow-wrap:anywhere}
+.report04 .verdict-box[data-tone="real"]{--signal:#80efd2}
+.report04 .verdict-box[data-tone="fake"]{--signal:#ff979e}
+.report04 .decision-kind{font-size:12px;font-weight:650;text-transform:uppercase;letter-spacing:.09em;color:var(--signal)}
+.report04 .verdict-box h2{display:flex;align-items:center;gap:10px;margin:0;font-size:clamp(23px,2.5vw,34px);line-height:1.15;letter-spacing:-.035em;color:var(--signal)}
+.report04 .verdict-box svg{flex:none}
+.report04 .decision-official{border-top:1px solid var(--line);padding-top:12px;font-size:15px}
+.report04 .decision-official strong{color:#ffda90}
+.model-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.model-table th,.model-table td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.model-table th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.model-table td.num,.model-table th.num{text-align:right;padding-right:0;padding-left:28px;white-space:nowrap}
+.model-table td:nth-child(2){padding-right:4px}
+.model-note{display:block;font-size:12px;color:var(--muted);margin-top:3px;line-height:1.45}
+@media(max-width:560px){
+ .model-table thead{display:none}
+ .model-table tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
+ .model-table td{display:flex;justify-content:space-between;gap:18px;border:0;padding:3px 0}
+ .model-table td::before{content:attr(data-label);color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+ .model-table td:first-child{display:block}.model-table td:first-child::before{content:""}
+ .model-table td.num{text-align:right;padding-left:0}
+}
+.tl-nav{display:flex;gap:12px;flex-wrap:nowrap;margin-top:10px}
+.tl-nav button{flex:1 1 0;min-width:0;justify-content:center;text-align:center}
+.tl-nav button,.chip{min-height:44px;padding:10px 16px;border:1px solid #2d6053;border-radius:10px;
+ background:#15352f;color:var(--accent);font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.tl-nav button:disabled{opacity:.45}
+.chip[aria-pressed=true]{background:#2d6053;color:#eafff7}
+.tl-detail{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.tl-chart{width:100%;height:auto;display:block}
+.tl-point{cursor:pointer}.tl-point:focus{outline:none}.tl-point:focus .tl-hit{stroke:#92d3ff;stroke-width:2}
+.hm-stage{display:grid;place-items:center;background:#080e11;border-radius:12px;min-height:250px;overflow:hidden;padding:8px}
+.hm-frame{position:relative;width:fit-content;max-width:100%;line-height:0}
+.hm-frame img{display:block;max-width:100%;max-height:470px;width:auto;height:auto}
+.hm-overlay{position:absolute;display:grid;grid-auto-rows:1fr;pointer-events:none;outline:2px solid var(--accent)}
+.hm-overlay i{display:block}
+.hm-outline{background:transparent;box-shadow:0 0 0 999px #0003}
+.hm-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.hm-opacity{display:inline-flex;gap:8px;align-items:center;margin:0;font-size:13px;color:var(--muted)}
+.hm-legend .sw{display:inline-block;width:10px;height:10px;border-radius:3px;vertical-align:-1px}
+.hm-legend .red{background:#ff4028}.hm-legend .blue{background:#408cff}
+.stage-tabs{display:flex;gap:10px;margin:10px 0;flex-wrap:wrap}
+.pdf-row{display:grid;gap:8px}
+.pdf-row label{margin:0;align-items:flex-start}
+details.tech{margin-top:4px}
+.kv{display:grid;gap:6px;margin:8px 0 0}
+.kv div{display:flex;justify-content:space-between;gap:18px}
+.kv dt{color:var(--muted);font-size:13px}.kv dd{margin:0;font-size:14px;text-align:right}

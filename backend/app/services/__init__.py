@@ -1,0 +1,1 @@
+"""Local service adapters for the API."""
